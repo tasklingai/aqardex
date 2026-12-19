@@ -5,8 +5,23 @@ Dubai Land Department (DLD) open data. This repository holds the **free embeddab
 widgets** of those tools: live, auto-updating tables you can put on a blog, a
 brokerage site or a news article with one `<iframe>`.
 
-**Widget gallery with live preview and code generator:**
+**Widget gallery with live preview, open datasets and copy-paste HTML tables:**
 https://tasklingai.github.io/aqardex/
+
+## Open Research Datasets (CC BY 4.0)
+
+For journalists, researchers, and bloggers who prefer derived CSV datasets, 2-page PDF briefs, publication-ready PNG charts, or plain semantic HTML tables (no `<iframe>` required), Skyline Index publishes monthly open datasets in a dedicated repository:
+
+- **Open Data Repository:** [tasklingai/dubai-open-real-estate-datasets](https://github.com/tasklingai/dubai-open-real-estate-datasets)
+- **AI / Plain-Markdown Digest:** [SUMMARY.md](https://github.com/tasklingai/dubai-open-real-estate-datasets/blob/main/SUMMARY.md)
+- **Live Benchmarks & Methodology:** [skylineindex.com/en/pulse](https://skylineindex.com/en/pulse) · [skylineindex.com/en/methodology](https://skylineindex.com/en/methodology)
+
+December 2026 release includes:
+1. **Dubai’s AED 2M Golden Visa Cliff** (2021 vs. 2025–2026 sales & DLD valuations bunching + PDF brief)
+2. **New Lease vs. Renewal Rent Gap** (368,468 single-unit Ejari contracts across 82+ communities + PDF brief)
+3. **Off-Plan vs. Ready Paradox & 2015–2026 Size Shrinkflation**
+4. **RERA Service Charge Inflation (2022–2026, 996 matched buildings)**
+5. **Commercial Office, Shop & Warehouse Ejari Benchmarks**
 
 ## Products
 
