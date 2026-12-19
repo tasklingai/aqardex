@@ -13,6 +13,7 @@ https://tasklingai.github.io/aqardex/
 For journalists, researchers, and bloggers who prefer derived CSV datasets, 2-page PDF briefs, publication-ready PNG charts, or plain semantic HTML tables (no `<iframe>` required), Skyline Index publishes monthly open datasets in a dedicated repository:
 
 - **Open Data Repository:** [tasklingai/dubai-open-real-estate-datasets](https://github.com/tasklingai/dubai-open-real-estate-datasets)
+- **Zenodo Archival DOI:** [10.5281/zenodo.25427810](https://doi.org/10.5281/zenodo.25427810) (Dec 2026 `v2026.12.1`: [10.5281/zenodo.25427811](https://doi.org/10.5281/zenodo.25427811))
 - **AI / Plain-Markdown Digest:** [SUMMARY.md](https://github.com/tasklingai/dubai-open-real-estate-datasets/blob/main/SUMMARY.md)
 - **Live Benchmarks & Methodology:** [skylineindex.com/en/pulse](https://skylineindex.com/en/pulse) · [skylineindex.com/en/methodology](https://skylineindex.com/en/methodology)
 
