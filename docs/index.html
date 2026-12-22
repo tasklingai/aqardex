@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; frame-src https://skylineindex.com https://cranescore.com https://myunitworth.com; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="index, follow">
   <title>AqarDex Widgets &amp; Dubai Open Real Estate Data</title>
   <meta name="description" content="Free Dubai property data widgets, open CSV datasets, PDF research briefs and copy-paste HTML tables by Skyline Index (AqarDex) from Dubai Land Department open data.">
   <link rel="canonical" href="https://tasklingai.github.io/aqardex/">
@@ -19,9 +20,10 @@
     <div class="wrap top-row">
       <a class="brand" href="https://aqardex.com">AqarDex</a>
       <nav aria-label="Products and resources">
+        <a href="https://tasklingai.github.io/">Open Data Hub</a>
         <a href="#open-datasets">Open datasets</a>
         <a href="#html-tables">HTML tables</a>
-        <a href="https://skylineindex.com">Skyline Index</a>
+        <a href="https://skylineindex.com/en/pulse">Skyline Index</a>
         <a href="https://cranescore.com">CraneScore</a>
         <a href="https://myunitworth.com">My Unit Worth</a>
       </nav>
@@ -33,7 +35,8 @@
       <h1>Free Dubai property data widgets &amp; open datasets</h1>
       <p>Live embeddable tables, copy-paste semantic HTML tables, and CC BY 4.0 derived CSV datasets built on
         Dubai Land Department open data. Pick a live <code>&lt;iframe&gt;</code> widget below or jump straight to
-        our <a href="#open-datasets">December 2026 open research datasets</a>.</p>
+        our <a href="#open-datasets">December 2026 open research datasets</a> and
+        <a href="https://skylineindex.com/en/pulse">Skyline Index Market Pulse</a>.</p>
     </section>
 
     <section class="builder" aria-labelledby="builder-title">
@@ -60,7 +63,9 @@
       </div>
 
       <h3>Live preview</h3>
-      <div id="preview" class="preview"></div>
+      <div id="preview" class="preview">
+        <p class="preview-credit">Source: <a href="https://skylineindex.com/en/pulse" target="_blank" rel="noopener">Skyline Index — Dubai Market Pulse</a> (Dubai Land Department open data)</p>
+      </div>
     </section>
 
     <section class="datasets" id="open-datasets" aria-labelledby="datasets-title">
@@ -69,9 +74,11 @@
           <h2 id="datasets-title">Open research datasets &amp; briefs (December 2026)</h2>
           <p class="section-sub">Derived, aggregated benchmarks from official Dubai Land Department (DLD) Open Data
             (18 Dec 2025 – 17 Dec 2026, CC BY 4.0; zero raw transaction rows, minimum sample floors enforced).
-            Source repository:
-            <a href="https://github.com/tasklingai/dubai-open-real-estate-datasets" target="_blank" rel="noopener">github.com/tasklingai/dubai-open-real-estate-datasets</a> ·
+            Official mirrors:
+            <a href="https://github.com/tasklingai/dubai-open-real-estate-datasets" target="_blank" rel="noopener">GitHub</a> ·
             <a href="https://doi.org/10.5281/zenodo.25427810" target="_blank" rel="noopener">Zenodo DOI 10.5281/zenodo.25427810</a> ·
+            <a href="https://huggingface.co/datasets/skyline-index/dubai-real-estate-open-benchmarks" target="_blank" rel="noopener">Hugging Face</a> ·
+            <a href="https://www.kaggle.com/datasets/skylineindex/dubai-real-estate-open-benchmarks-dec-2026" target="_blank" rel="noopener">Kaggle</a> ·
             <a href="https://skylineindex.com/en/methodology" target="_blank" rel="noopener">Methodology</a>.</p>
         </div>
       </div>
@@ -79,9 +86,10 @@
       <div class="dataset-grid">
         <article class="ds-card">
           <div class="ds-tag">Sales &amp; Valuations · 2021 vs 2026</div>
-          <h3>Dubai’s AED 2M Golden Visa Cliff</h3>
-          <p>DLD sales jump <strong>+86.5%</strong> at AED 2.00M–2.05M (ready sales <strong>+148.3%</strong>, official valuations <strong>+235.7%</strong>) vs. a flat +4.3% pre-reform 2021 baseline. Business Bay surges +247.5%.</p>
+          <h3><a href="golden-visa-2m-cliff.html">Dubai’s AED 2M Golden Visa Cliff</a></h3>
+          <p>DLD sales jump <strong>+86.5%</strong> at AED 2.00M–2.05M (ready sales <strong>+148.3%</strong>, official valuations <strong>+235.7%</strong>) vs. a flat pre-reform 2021 baseline. Business Bay surges +247.5%.</p>
           <div class="ds-links">
+            <a href="golden-visa-2m-cliff.html">HTML Benchmark Page</a>
             <a href="https://github.com/tasklingai/dubai-open-real-estate-datasets/blob/main/datasets/2026-12/dubai-golden-visa-2m-bunching-2026-12.csv" target="_blank" rel="noopener">Bands CSV</a>
             <a href="https://github.com/tasklingai/dubai-open-real-estate-datasets/blob/main/datasets/2026-12/dubai-golden-visa-2m-by-area-2026-12.csv" target="_blank" rel="noopener">Areas CSV</a>
             <a href="https://github.com/tasklingai/dubai-open-real-estate-datasets/blob/main/reports/2026-12/skyline-index-dubai-golden-visa-2m-cliff-2026-12.pdf" target="_blank" rel="noopener">PDF Brief</a>
@@ -91,9 +99,10 @@
 
         <article class="ds-card">
           <div class="ds-tag">Ejari Rents · 368,468 Contracts</div>
-          <h3>Two-Speed Rental Market: New vs. Renewals</h3>
+          <h3><a href="dubai-rent-renewal-gap.html">Two-Speed Rental Market: New vs. Renewals</a></h3>
           <p>Size-adjusted 1BR new leases cost <strong>+11% to +27.6% more per sq ft</strong> than renewals in mid-market hubs (DIP, Arjan, Business Bay, JVC), while Dubai Marina (0.0%) and Downtown (+0.8%) sit near parity.</p>
           <div class="ds-links">
+            <a href="dubai-rent-renewal-gap.html">HTML Benchmark Page</a>
             <a href="https://github.com/tasklingai/dubai-open-real-estate-datasets/blob/main/datasets/2026-12/dubai-rent-renewal-gap-2026-12.csv" target="_blank" rel="noopener">Rent Gap CSV</a>
             <a href="https://github.com/tasklingai/dubai-open-real-estate-datasets/blob/main/reports/2026-12/skyline-index-dubai-rent-renewal-gap-2026-12.pdf" target="_blank" rel="noopener">PDF Brief</a>
             <a href="https://github.com/tasklingai/dubai-open-real-estate-datasets/blob/main/charts/2026-12/chart-2-rent-new-vs-renewal-gap.png" target="_blank" rel="noopener">PNG Chart</a>
@@ -108,6 +117,7 @@
             <a href="https://github.com/tasklingai/dubai-open-real-estate-datasets/blob/main/datasets/2026-12/dubai-offplan-vs-ready-spread-2026-12.csv" target="_blank" rel="noopener">Spread CSV</a>
             <a href="https://github.com/tasklingai/dubai-open-real-estate-datasets/blob/main/datasets/2026-12/dubai-apartment-size-shrinkflation-2015-2026.csv" target="_blank" rel="noopener">2015–2026 CSV</a>
             <a href="https://github.com/tasklingai/dubai-open-real-estate-datasets/blob/main/charts/2026-12/chart-3-offplan-vs-ready-paradox.png" target="_blank" rel="noopener">PNG Chart</a>
+            <a href="https://skylineindex.com/data/dubai-offplan.md" target="_blank" rel="noopener">Live Markdown</a>
           </div>
         </article>
 
@@ -118,14 +128,16 @@
           <div class="ds-links">
             <a href="https://github.com/tasklingai/dubai-open-real-estate-datasets/blob/main/datasets/2026-12/dubai-service-charge-inflation-2022-2026.csv" target="_blank" rel="noopener">Service Charges CSV</a>
             <a href="https://github.com/tasklingai/dubai-open-real-estate-datasets/blob/main/charts/2026-12/chart-4-service-charge-inflation.png" target="_blank" rel="noopener">PNG Chart</a>
+            <a href="https://skylineindex.com/data/dubai-service-charges.md" target="_blank" rel="noopener">Live Markdown</a>
           </div>
         </article>
 
         <article class="ds-card">
           <div class="ds-tag">Commercial Ejari · Offices &amp; Warehouses</div>
-          <h3>Dubai Office, Shop &amp; Warehouse Benchmarks</h3>
+          <h3><a href="dubai-commercial-office-rents.html">Dubai Office, Shop &amp; Warehouse Benchmarks</a></h3>
           <p>Physical single-unit offices (≥400 sq ft) lease at <strong>AED 151/sq ft</strong> in Business Bay (7.5% gross yield) and <strong>AED 127/sq ft</strong> in JLT (7.3%). New warehouse leases trade +40% to +85% above renewals.</p>
           <div class="ds-links">
+            <a href="dubai-commercial-office-rents.html">HTML Benchmark Page</a>
             <a href="https://github.com/tasklingai/dubai-open-real-estate-datasets/blob/main/datasets/2026-12/dubai-commercial-rents-yields-2026-12.csv" target="_blank" rel="noopener">Commercial CSV</a>
             <a href="https://github.com/tasklingai/dubai-open-real-estate-datasets/blob/main/charts/2026-12/chart-5-commercial-office-warehouse-rents.png" target="_blank" rel="noopener">PNG Chart</a>
           </div>
@@ -134,11 +146,11 @@
         <article class="ds-card ds-card-accent">
           <div class="ds-tag">Machine-Readable · LLM &amp; Research Ready</div>
           <h3>AI Digest &amp; Academic Citation</h3>
-          <p>Download the plain-Markdown digest (<code>SUMMARY.md</code>), Frictionless <code>datapackage.json</code>, or <code>CITATION.cff</code> for journalists, analysts, and AI assistants.</p>
+          <p>Read live AI-ready Markdown indexes (<code>/llms.txt</code> &amp; <code>/llms-full.txt</code>), open CSVs, or academic citation files for journalists, analysts, and AI assistants.</p>
           <div class="ds-links">
+            <a href="https://skylineindex.com/llms.txt" target="_blank" rel="noopener">llms.txt</a>
+            <a href="https://skylineindex.com/llms-full.txt" target="_blank" rel="noopener">llms-full.txt</a>
             <a href="https://doi.org/10.5281/zenodo.25427810" target="_blank" rel="noopener">Zenodo DOI</a>
-            <a href="https://github.com/tasklingai/dubai-open-real-estate-datasets/blob/main/SUMMARY.md" target="_blank" rel="noopener">SUMMARY.md</a>
-            <a href="https://github.com/tasklingai/dubai-open-real-estate-datasets/blob/main/CITATION.cff" target="_blank" rel="noopener">CITATION.cff</a>
             <a href="https://skylineindex.com/en/press" target="_blank" rel="noopener">Skyline Press Room</a>
           </div>
         </article>
@@ -146,13 +158,39 @@
 
       <div class="html-builder" id="html-tables">
         <h3>Copy-paste static HTML tables (no iframe required)</h3>
-        <p class="section-sub">Prefer plain semantic HTML in WordPress, Ghost, Webflow, or editorial CMSs? Pick a December 2026 benchmark table below and copy the clean markup with built-in Skyline Index attribution.</p>
+        <p class="section-sub">Prefer plain semantic HTML in WordPress, Ghost, Webflow, or editorial CMSs? Pick a December 2026 benchmark table below or open its dedicated static page:
+          <a href="golden-visa-2m-cliff.html">Golden Visa 2M Table</a> ·
+          <a href="dubai-rent-renewal-gap.html">1BR Rent Gap Table</a> ·
+          <a href="dubai-commercial-office-rents.html">Commercial Office Rents Table</a>.</p>
         <div class="controls controls-single">
           <label>Static HTML table (Dec 2026 snapshot)
             <select id="html-table-select"></select>
           </label>
         </div>
-        <div id="html-table-preview" class="table-wrap"></div>
+        <div id="html-table-preview" class="table-wrap">
+          <table class="static-table">
+            <caption>Dubai AED 2M Golden Visa Threshold: Top Communities by Sales Jump (18 Dec 2025 – 17 Dec 2026)</caption>
+            <thead>
+              <tr>
+                <th scope="col">Community</th>
+                <th scope="col" class="num">Sales AED 1.95M–1.999M</th>
+                <th scope="col" class="num">Sales AED 2.00M–2.049M</th>
+                <th scope="col" class="num">Threshold Jump</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><a href="https://skylineindex.com/en/area/business-bay" target="_blank" rel="noopener">Business Bay</a></td><td class="num">61</td><td class="num">212</td><td class="num">+247.5%</td></tr>
+              <tr><td><a href="https://skylineindex.com/en/area/dubai-maritime-city" target="_blank" rel="noopener">Dubai Maritime City</a></td><td class="num">23</td><td class="num">65</td><td class="num">+182.6%</td></tr>
+              <tr><td><a href="https://skylineindex.com/en/area/dubai-marina" target="_blank" rel="noopener">Dubai Marina</a></td><td class="num">22</td><td class="num">60</td><td class="num">+172.7%</td></tr>
+              <tr><td><a href="https://skylineindex.com/en/area/al-furjan" target="_blank" rel="noopener">Al Furjan</a></td><td class="num">17</td><td class="num">43</td><td class="num">+152.9%</td></tr>
+              <tr><td><a href="https://skylineindex.com/en/area/jumeirah-village-circle" target="_blank" rel="noopener">Jumeirah Village Circle</a></td><td class="num">48</td><td class="num">109</td><td class="num">+127.1%</td></tr>
+              <tr><td><a href="https://skylineindex.com/en/area/damac-hills-2" target="_blank" rel="noopener">DAMAC Hills 2</a></td><td class="num">31</td><td class="num">69</td><td class="num">+122.6%</td></tr>
+            </tbody>
+            <tfoot>
+              <tr><td colspan="4">Source: <a href="https://skylineindex.com/en/pulse" target="_blank" rel="noopener">Skyline Index</a> analysis of Dubai Land Department Open Data (<a href="https://skylineindex.com/en/methodology" target="_blank" rel="noopener">methodology</a>).</td></tr>
+            </tfoot>
+          </table>
+        </div>
         <div class="code">
           <div class="code-head">
             <span>Semantic HTML table markup</span>
@@ -161,6 +199,29 @@
           <textarea id="html-snippet" readonly rows="8" spellcheck="false" aria-label="Static HTML table code"></textarea>
           <p class="hint" id="copy-html-status" role="status" aria-live="polite"></p>
         </div>
+      </div>
+    </section>
+
+    <section class="datasets" id="community-benchmarks" aria-labelledby="communities-title">
+      <h2 id="communities-title">Featured Dubai community benchmarks (Skyline Index)</h2>
+      <p class="section-sub">Direct links to live area sales, Ejari rent, and building data pages referenced in our December 2026 datasets (<a href="https://skylineindex.com/en/areas">browse all Dubai areas</a>):</p>
+      <div class="ds-links">
+        <a href="https://skylineindex.com/en/area/business-bay">Business Bay</a>
+        <a href="https://skylineindex.com/en/area/dubai-marina">Dubai Marina</a>
+        <a href="https://skylineindex.com/en/area/downtown-dubai">Downtown Dubai</a>
+        <a href="https://skylineindex.com/en/area/jumeirah-village-circle">Jumeirah Village Circle</a>
+        <a href="https://skylineindex.com/en/area/dubai-hills-estate">Dubai Hills Estate</a>
+        <a href="https://skylineindex.com/en/area/arjan">Arjan</a>
+        <a href="https://skylineindex.com/en/area/dubai-investment-park">Dubai Investment Park</a>
+        <a href="https://skylineindex.com/en/area/dubai-silicon-oasis">Dubai Silicon Oasis</a>
+        <a href="https://skylineindex.com/en/area/dubai-maritime-city">Dubai Maritime City</a>
+        <a href="https://skylineindex.com/en/area/al-furjan">Al Furjan</a>
+        <a href="https://skylineindex.com/en/area/damac-hills-2">DAMAC Hills 2</a>
+        <a href="https://skylineindex.com/en/area/jumeirah-lake-towers">Jumeirah Lake Towers</a>
+        <a href="https://skylineindex.com/en/area/sheikh-zayed-road">Sheikh Zayed Road</a>
+        <a href="https://skylineindex.com/en/area/barsha-heights">Barsha Heights</a>
+        <a href="https://skylineindex.com/en/area/al-barsha">Al Barsha</a>
+        <a href="https://skylineindex.com/en/pulse/weekly/2026-12-07">Weekly Market Pulse (7–13 Dec 2026)</a>
       </div>
     </section>
 
@@ -193,13 +254,18 @@
         <li>Figures are derived estimates and aggregates, not a valuation or financial advice.</li>
       </ul>
       <p>The live widget is a cross-origin iframe: it cannot read or change your page, and the snippet adds no script to it.
-        Full terms and source: <a href="https://github.com/tasklingai/aqardex">github.com/tasklingai/aqardex</a>.</p>
+        Full terms and source: <a href="https://github.com/tasklingai/aqardex">github.com/tasklingai/aqardex</a> ·
+        Root directory: <a href="https://tasklingai.github.io/">tasklingai.github.io</a>.</p>
     </section>
   </main>
 
   <footer class="foot">
     <div class="wrap">
-      <a href="https://aqardex.com">aqardex.com</a> · <a href="https://skylineindex.com/en/pulse">skylineindex.com</a> · <a href="mailto:press@aqardex.com">press@aqardex.com</a> ·
+      <a href="https://tasklingai.github.io/">tasklingai.github.io</a> ·
+      <a href="https://aqardex.com">aqardex.com</a> ·
+      <a href="https://skylineindex.com/en/pulse">skylineindex.com</a> ·
+      <a href="https://b2b.aqardex.com/apply">AqarDex B2B</a> ·
+      <a href="mailto:press@aqardex.com">press@aqardex.com</a> ·
       AqarDex is a product of <a href="https://taskling.ai">Taskling LLC</a>
     </div>
   </footer>
